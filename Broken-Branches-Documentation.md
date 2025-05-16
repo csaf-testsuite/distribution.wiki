@@ -1,0 +1,120 @@
+# Overview
+This page documents the newly created branches that derive from the correct branch `Providerstruct`. Each of these branches contains errors related to the [CSAF Version 2.0](https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html) requirements. The purpose of this documentation is to provide a centralized view of what has already been changed
+
+# Changes
+| Branch Name                              | Description of Changes           |
+|:-----------------------------------------|----------------------------------|
+| 7.1.1_Requirement_1_Valid_CSAF_Document  | TODO                             |
+| 7.1.2_Requirement_2_Filename            | TODO                             |
+| 7.1.3_Requirement_3_TLS                 | TODO                             |
+| 7.1.4_Requirement_4_TLP:WHITE           | TODO                             |
+| 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED | TODO                           |
+| 7.1.6_Requirement_6_No_Redirects        | TODO                             |
+| 7.1.7_Requirement_7_Provider-metadata.json | TODO                           |
+| 7.1.8_Requirement_8_security.txt        | TODO                             |
+| 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | TODO           |
+| 7.1.10_Requirement_10_DNS_Path          | TODO                             |
+| 7.1.11_Requirement_11_One_Folder_per_Year | TODO                           |
+| 7.1.12_Requirement_12_index.txt         | TODO                             |
+| 7.1.13_Requirement_13_changes.csv       | TODO                             |
+| 7.1.14_Requirement_14_Directory_listings | TODO                            |
+| 7.1.15_Requirement_15_ROLIE_Feed        | TODO                             |
+| 7.1.16_Requirement_16_ROLIE_service_document | TODO                          |
+| 7.1.17_Requirement_17_ROLIE_category_document | TODO                        |
+| 7.1.18_Requirement_18_Integrity         | TODO                             |
+| 7.1.19_Requirement_19_Signatures        | TODO                             |
+| 7.1.20_Requirement_20_Public_OpenPGP_Key | TODO                           |
+| 7.1.21_Requirement_21_List_of_CSAF_Providers | TODO                         |
+| 7.1.22_Requirement_22_Two_disjoint_issuing_parties | TODO                    |
+| 7.1.23_Requirement_23_Mirror            | TODO                             |
+
+# Folder structure
+```
+.
+├── csaf
+│   ├── amber
+│   │   ├── 2018
+│   │   │   ├── amber_3.json
+│   │   │   ├── amber_3.json.asc
+│   │   │   ├── amber_3.json.sha256
+│   │   │   └── amber_3.json.sha512
+│   │   ├── 2019
+│   │   │   ├── amber_2.json
+│   │   │   ├── amber_2.json.asc
+│   │   │   ├── amber_2.json.sha256
+│   │   │   └── amber_2.json.sha512
+│   │   ├── 2020
+│   │   │   ├── amber_1.json
+│   │   │   ├── amber_1.json.asc
+│   │   │   ├── amber_1.json.sha256
+│   │   │   └── amber_1.json.sha512
+│   │   ├── category-amber.json
+│   │   ├── changes.csv
+│   │   ├── csaf-feed-tlp-amber.json
+│   │   └── index.txt
+│   ├── green
+│   │   ├── 2018
+│   │   │   ├── green_3.json
+│   │   │   ├── green_3.json.asc
+│   │   │   ├── green_3.json.sha256
+│   │   │   └── green_3.json.sha512
+│   │   ├── 2019
+│   │   │   ├── green_2.json
+│   │   │   ├── green_2.json.asc
+│   │   │   ├── green_2.json.sha256
+│   │   │   └── green_2.json.sha512
+│   │   ├── 2020
+│   │   │   ├── green_1.json
+│   │   │   ├── green_1.json.asc
+│   │   │   ├── green_1.json.sha256
+│   │   │   └── green_1.json.sha512
+│   │   ├── category-green.json
+│   │   ├── changes.csv
+│   │   ├── csaf-feed-tlp-green.json
+│   │   └── index.txt
+│   ├── openpgp
+│   │   └── publickey.asc
+│   ├── provider-metadata.json
+│   ├── red
+│   │   ├── 2018
+│   │   │   ├── red_3.json
+│   │   │   ├── red_3.json.asc
+│   │   │   ├── red_3.json.sha256
+│   │   │   └── red_3.json.sha512
+│   │   ├── 2019
+│   │   │   ├── red_2.json
+│   │   │   ├── red_2.json.asc
+│   │   │   ├── red_2.json.sha256
+│   │   │   └── red_2.json.sha512
+│   │   ├── 2020
+│   │   │   ├── red_1.json
+│   │   │   ├── red_1.json.asc
+│   │   │   ├── red_1.json.sha256
+│   │   │   └── red_1.json.sha512
+│   │   ├── category-red.json
+│   │   ├── changes.csv
+│   │   ├── csaf-feed-tlp-red.json
+│   │   └── index.txt
+│   ├── service.json
+│   └── white
+│       ├── 2018
+│       │   ├── white_3.json
+│       │   ├── white_3.json.asc
+│       │   ├── white_3.json.sha256
+│       │   └── white_3.json.sha512
+│       ├── 2019
+│       │   ├── white_2.json
+│       │   ├── white_2.json.asc
+│       │   ├── white_2.json.sha256
+│       │   └── white_2.json.sha512
+│       ├── 2020
+│       │   ├── white_1.json
+│       │   ├── white_1.json.asc
+│       │   ├── white_1.json.sha256
+│       │   └── white_1.json.sha512
+│       ├── category-white.json
+│       ├── changes.csv
+│       ├── csaf-feed-tlp-white.json
+│       └── index.txt
+└── security.txt
+```
