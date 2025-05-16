@@ -14,7 +14,7 @@ This page documents the newly created branches that derive from the correct bran
 | 7.1.8_Requirement_8_security.txt                              | Change https to http in `security.txt`  |
 | 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | Change https to http in `canonical_url` in `csaf/provider-metadata.json`  |
 | 7.1.10_Requirement_10_DNS_Path                                | TODO                             |
-| 7.1.11_Requirement_11_One_Folder_per_Year                     | TODO                             |
+| 7.1.11_Requirement_11_One_Folder_per_Year                     | Rename folder `csaf/green/2020` to `csaf/green/2020_incorrect`    |
 | 7.1.12_Requirement_12_index.txt                               | Remove `csaf/amber/index.txt`                 |
 | 7.1.13_Requirement_13_changes.csv                             | Change sorting order in `csaf/white/changes.csv` |
 | 7.1.14_Requirement_14_Directory_listings                      | TODO                             |
