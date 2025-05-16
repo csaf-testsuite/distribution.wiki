@@ -5,24 +5,24 @@ This page documents the newly created branches that derive from the correct bran
 | Branch Name                                                   | Description of Changes           |
 |:--------------------------------------------------------------|----------------------------------|
 | 7.1.1_Requirement_1_Valid_CSAF_Document                       | TODO                             |
-| 7.1.2_Requirement_2_Filename                                  | TODO                             |
+| 7.1.2_Requirement_2_Filename                                  | Rename amber_1.[json, asc, sha256, sha512] to amber#1.* and update the signature and hash files  |
 | 7.1.3_Requirement_3_TLS                                       | TODO                             |
 | 7.1.4_Requirement_4_TLP:WHITE                                 | TODO                             |
 | 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     | TODO                             |
 | 7.1.6_Requirement_6_No_Redirects                              | TODO                             |
-| 7.1.7_Requirement_7_Provider-metadata.json                    | TODO                             |
-| 7.1.8_Requirement_8_security.txt                              | TODO                             |
-| 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | TODO                             |
+| 7.1.7_Requirement_7_Provider-metadata.json                    | Remove provider-metadata.json    |
+| 7.1.8_Requirement_8_security.txt                              | Change https to http             |
+| 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | Change https to http in 'canonical_url' in provider-metadata.json  |
 | 7.1.10_Requirement_10_DNS_Path                                | TODO                             |
 | 7.1.11_Requirement_11_One_Folder_per_Year                     | TODO                             |
-| 7.1.12_Requirement_12_index.txt                               | TODO                             |
-| 7.1.13_Requirement_13_changes.csv                             | TODO                             |
+| 7.1.12_Requirement_12_index.txt                               | Remove index.txt                 |
+| 7.1.13_Requirement_13_changes.csv                             | Change sorting order in 'csaf/white/changes.csv' |
 | 7.1.14_Requirement_14_Directory_listings                      | TODO                             |
 | 7.1.15_Requirement_15_ROLIE_Feed                              | TODO                             |
 | 7.1.16_Requirement_16_ROLIE_service_document                  | TODO                             |
 | 7.1.17_Requirement_17_ROLIE_category_document                 | TODO                             |
 | 7.1.18_Requirement_18_Integrity                               | TODO                             |
-| 7.1.19_Requirement_19_Signatures                              | TODO                             |
+| 7.1.19_Requirement_19_Signatures                              | Remove 'chaff/white/2020/white_1.json.asc'       |
 | 7.1.20_Requirement_20_Public_OpenPGP_Key                      | TODO                             |
 
 
