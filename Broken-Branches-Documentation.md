@@ -4,7 +4,8 @@ This page documents the newly created branches that derive from the correct bran
 # Changes
 | Branch Name                                                   | Description of Changes           |
 |:--------------------------------------------------------------|----------------------------------|
-| 7.1.1_Requirement_1_Valid_CSAF_Document                       | Change `tracking.status` to `incorrect status` in file `csaf/red/2018/red_3.json`.                             |
+| 7.1.1_Requirement_1_Valid_CSAF_Document                       | Change `tracking.status` to `incorrect status` in file `csaf/red/2018/red_3.json` and generate the s
+ignature and integrity files.                             |
 | 7.1.2_Requirement_2_Filename                                  | Rename `csaf/amber/2020/amber_1.[json, json.asc, json.sha256, json.sha512]` to <br> `amber#1.*` and update the signature and hash files  |
 | 7.1.3_Requirement_3_TLS                                       | TODO                             |
 | 7.1.4_Requirement_4_TLP:WHITE                                 | TODO                             |
