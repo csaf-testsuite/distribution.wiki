@@ -19,8 +19,8 @@ This page documents the newly created branches that derive from the correct bran
 | 7.1.13_Requirement_13_changes.csv                             | `csaf/white/changes.csv`|  Change sorting order in `csaf/white/changes.csv` |
 | 7.1.14_Requirement_14_Directory_listings                      | |  TODO                             |
 | 7.1.15_Requirement_15_ROLIE_Feed                              | |  TODO                             |
-| 7.1.16_Requirement_16_ROLIE_service_document                  | |  TODO                             |
-| 7.1.17_Requirement_17_ROLIE_category_document                 | `csaf/red/category-red.json` |  Remove JSON formatting from file `csaf/red/category-red.json`                             |
+| 7.1.16_Requirement_16_ROLIE_service_document                  | 'csaf/red/csaf-feed-tlp-red.json'    |  Remove JSON formatting by removing the '{' and '}' from file 'csaf/red/csaf-feed-tlp-red.json'                             |
+| 7.1.17_Requirement_17_ROLIE_category_document                 | `csaf/red/category-red.json` |  Remove JSON formatting from file `csaf/red/category-red.json` by removing the file content                             |
 | 7.1.18_Requirement_18_Integrity                               | |  TODO                             |
 | 7.1.19_Requirement_19_Signatures                              | `csaf/white/2020/white_1.json.asc` |  Remove `csaf/white/2020/white_1.json.asc`       |
 | 7.1.20_Requirement_20_Public_OpenPGP_Key                      | |  TODO                             |
