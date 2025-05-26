@@ -6,18 +6,18 @@ This page documents the newly created branches that derive from the correct bran
 |:--------------------------------------------------------------|-----|-----------------------------|
 | 7.1.1_Requirement_1_Valid_CSAF_Document                       | `csaf/red/2018/red_3.json` | Change `tracking.status` to `incorrect status` in file `csaf/red/2018/red_3.json` and generate the signature and integrity files.                             |
 | 7.1.2_Requirement_2_Filename                                  | `csaf/amber/2020/amber_1.json` <br> `csaf/amber/2020/amber_1.json.asc`<br> `csaf/amber/2020/amber_1.json.sha256` <br> `csaf/amber/2020/amber_1.json.sha512`| Rename `csaf/amber/2020/amber_1.[json, json.asc, json.sha256, json.sha512]` to <br> `amber#1.*` and update the signature and hash files  |
-| 7.1.3_Requirement_3_TLS                                       | | TODO                             |
-| 7.1.4_Requirement_4_TLP:WHITE                                 | |  TODO                             |
-| 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     | |  TODO                             |
-| 7.1.6_Requirement_6_No_Redirects                              | |  TODO                             |
+| 7.1.3_Requirement_3_TLS                                       | | Is a server configuration.                             |
+| 7.1.4_Requirement_4_TLP:WHITE                                 | |  Is a server configuration.                             |
+| 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     | |  Is a server configuration.                             |
+| 7.1.6_Requirement_6_No_Redirects                              | |  Is a server configuration.                             |
 | 7.1.7_Requirement_7_Provider-metadata.json                    | `csaf/provider-metadata.json` |  Remove `csaf/provider-metadata.json`    |
 | 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Change https to http in `security.txt`  |
 | 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | `csaf/provider-metadata.json` |  Change https to http in `canonical_url` in `csaf/provider-metadata.json`  |
-| 7.1.10_Requirement_10_DNS_Path                                | |  TODO                             |
+| 7.1.10_Requirement_10_DNS_Path                                | |  Is a server configuration.                             |
 | 7.1.11_Requirement_11_One_Folder_per_Year                     | `csaf/green/2020` |  Rename folder `csaf/green/2020` to `csaf/green/2020_incorrect`    |
 | 7.1.12_Requirement_12_index.txt                               | `csaf/amber/index.txt` |  Remove `csaf/amber/index.txt`                 |
 | 7.1.13_Requirement_13_changes.csv                             | `csaf/white/changes.csv`|  Change sorting order in `csaf/white/changes.csv` |
-| 7.1.14_Requirement_14_Directory_listings                      | |  TODO                             |
+| 7.1.14_Requirement_14_Directory_listings                      | |  Is a server configuration.                             |
 | 7.1.15_Requirement_15_ROLIE_Feed                              | `csaf/red/csaf-feed-tlp-red.json`   |  Remove field `feed.entry.link.rel = signature`                             |
 | 7.1.16_Requirement_16_ROLIE_service_document                  | `csaf/service.json`  |  Remove JSON formatting by removing the `{` and `}` from file `csaf/service.json`                             |
 | 7.1.17_Requirement_17_ROLIE_category_document                 | `csaf/red/category-red.json` |  Remove JSON formatting from file `csaf/red/category-red.json` by removing the file content                             |
