@@ -11,7 +11,7 @@ This page documents the newly created branches that derive from the correct bran
 | 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     | |  Is a server configuration.                             |
 | 7.1.6_Requirement_6_No_Redirects                              | |  Is a server configuration.                             |
 | 7.1.7_Requirement_7_Provider-metadata.json                    | `csaf/provider-metadata.json` |  Remove `csaf/provider-metadata.json`    |
-| 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Remove security.txt  |
+| 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Remove `security.txt`  |
 | 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | `csaf/provider-metadata.json` |  Change https to http in `canonical_url` in `csaf/provider-metadata.json`  |
 | 7.1.10_Requirement_10_DNS_Path                                | |  Is a server configuration.                             |
 | 7.1.11_Requirement_11_One_Folder_per_Year                     | `csaf/green/2020` |  Rename folder `csaf/green/2020` to `csaf/green/2020_incorrect`    |
