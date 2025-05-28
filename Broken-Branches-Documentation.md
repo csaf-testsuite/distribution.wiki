@@ -7,8 +7,8 @@ This page documents the newly created branches that derive from the correct bran
 | 7.1.1_Requirement_1_Valid_CSAF_Document                       | `csaf/red/2018/red_3.json` | Change `tracking.status` to `incorrect status` in file `csaf/red/2018/red_3.json` and generate the signature and integrity files.                             |
 | 7.1.2_Requirement_2_Filename                                  | `csaf/amber/2020/amber_1.json` <br> `csaf/amber/2020/amber_1.json.asc`<br> `csaf/amber/2020/amber_1.json.sha256` <br> `csaf/amber/2020/amber_1.json.sha512`| Rename `csaf/amber/2020/amber_1.[json, json.asc, json.sha256, json.sha512]` to <br> `amber#1.*` and update the signature and hash files  |
 | 7.1.3_Requirement_3_TLS                                       | | Is a server configuration.                              |
-| 7.1.4_Requirement_4_TLP:WHITE                                 | |  Is a server configuration.                             |
-| 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     | |  Is a server configuration.                             |
+| 7.1.4_Requirement_4_TLP:WHITE                                 | `csaf/amber/2019/amber_2.json` |  `csaf/amber/2019/amber_2.json` is now TLP:WHITE and still access-protected. All signatures and hashes for this file updated as well. |
+| 7.1.5_Requirement_5_TLP:AMBER_and_TLP:RED                     |`csaf/white/2019/white_2.json` | `csaf/white/2019/white_2.json` is now TLP:RED and still not access-protected. All signatures and hashes for this file updated as well.                              |
 | 7.1.6_Requirement_6_No_Redirects                              | |  Is a server configuration.                             |
 | 7.1.7_Requirement_7_Provider-metadata.json                    | `csaf/provider-metadata.json` |  Remove `csaf/provider-metadata.json`    |
 | 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Remove `security.txt`  |
