@@ -1,7 +1,11 @@
 # Overview
 This page documents the newly created branches that derive from the correct branch `Providerstruct`. Each of these branches contains errors related to the [CSAF Version 2.0](https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html) requirements. The purpose of this documentation is to provide a centralized view of what has already been changed
 
-# Changes
+# Overall changes
+- URLs replaced by delimiter
+- TODO: *.asc, *.sha256, *.sha512 files removed. These files are created automatically in the [contravider tool](https://github.com/csaf-testsuite/contravider).
+
+# Changes branch
 | Branch Name                                                   | Affected Path | Description of Changes           |
 |:--------------------------------------------------------------|-----|-----------------------------|
 | 7.1.1_Requirement_1_Valid_CSAF_Document                       | `csaf/red/2018/red_3.json` | Change `tracking.status` to `incorrect status` in file `csaf/red/2018/red_3.json` and generate the signature and integrity files.                             |
