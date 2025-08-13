@@ -2,7 +2,7 @@
 This page documents the newly created branches that derive from the correct branch `Providerstruct`. Each of these branches contains errors related to the [CSAF Version 2.0](https://docs.oasis-open.org/csaf/csaf/v2.0/os/csaf-v2.0-os.html) requirements. The purpose of this documentation is to provide a centralized view of what has already been changed
 
 # Overall changes
-- URLs replaced by delimiter
+- URLs replaced by delimiter (`$((`and `))$`)
 - TODO: *.asc, *.sha256, *.sha512 files removed. These files are created automatically in the [contravider tool](https://github.com/csaf-testsuite/contravider).
 
 # Changes branch
