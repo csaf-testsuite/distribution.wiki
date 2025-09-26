@@ -3,7 +3,7 @@ This page documents the newly created branches that derive from the correct bran
 
 # Overall changes
 - URLs replaced by delimiter (`$((`and `))$`)
-- TODO: *.asc, *.sha256, *.sha512 files removed. These files are created automatically in the [contravider tool](https://github.com/csaf-testsuite/contravider).
+- *.asc, *.sha256, *.sha512 files removed. These files are created automatically in the [contravider tool](https://github.com/csaf-testsuite/contravider).
 
 # Changes branch
 | Branch Name                                                   | Affected Path | Description of Changes           |
@@ -35,19 +35,10 @@ This page documents the newly created branches that derive from the correct bran
 │   ├── amber
 │   │   ├── 2018
 │   │   │   ├── amber_3.json
-│   │   │   ├── amber_3.json.asc
-│   │   │   ├── amber_3.json.sha256
-│   │   │   └── amber_3.json.sha512
 │   │   ├── 2019
 │   │   │   ├── amber_2.json
-│   │   │   ├── amber_2.json.asc
-│   │   │   ├── amber_2.json.sha256
-│   │   │   └── amber_2.json.sha512
 │   │   ├── 2020
 │   │   │   ├── amber_1.json
-│   │   │   ├── amber_1.json.asc
-│   │   │   ├── amber_1.json.sha256
-│   │   │   └── amber_1.json.sha512
 │   │   ├── category-amber.json
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-amber.json
@@ -55,19 +46,10 @@ This page documents the newly created branches that derive from the correct bran
 │   ├── green
 │   │   ├── 2018
 │   │   │   ├── green_3.json
-│   │   │   ├── green_3.json.asc
-│   │   │   ├── green_3.json.sha256
-│   │   │   └── green_3.json.sha512
 │   │   ├── 2019
 │   │   │   ├── green_2.json
-│   │   │   ├── green_2.json.asc
-│   │   │   ├── green_2.json.sha256
-│   │   │   └── green_2.json.sha512
 │   │   ├── 2020
 │   │   │   ├── green_1.json
-│   │   │   ├── green_1.json.asc
-│   │   │   ├── green_1.json.sha256
-│   │   │   └── green_1.json.sha512
 │   │   ├── category-green.json
 │   │   ├── changes.csv
 │   │   ├── csaf-feed-tlp-green.json
@@ -99,19 +81,10 @@ This page documents the newly created branches that derive from the correct bran
 │   └── white
 │       ├── 2018
 │       │   ├── white_3.json
-│       │   ├── white_3.json.asc
-│       │   ├── white_3.json.sha256
-│       │   └── white_3.json.sha512
 │       ├── 2019
 │       │   ├── white_2.json
-│       │   ├── white_2.json.asc
-│       │   ├── white_2.json.sha256
-│       │   └── white_2.json.sha512
 │       ├── 2020
 │       │   ├── white_1.json
-│       │   ├── white_1.json.asc
-│       │   ├── white_1.json.sha256
-│       │   └── white_1.json.sha512
 │       ├── category-white.json
 │       ├── changes.csv
 │       ├── csaf-feed-tlp-white.json
