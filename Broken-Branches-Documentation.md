@@ -5,6 +5,14 @@ This page documents the newly created branches that derive from the correct bran
 - URLs replaced by delimiter (`$((`and `))$`)
 - *.asc, *.sha256, *.sha512 files removed. These files are created automatically in the [contravider tool](https://github.com/csaf-testsuite/contravider).
 
+# Current Issues
+
+Branch 2 (7.1.2_Requirement_2_Filename ) has a number of issues when tested against the used-for-testing [CSAF Checker](https://github.com/gocsaf/csaf?tab=readme-ov-file#csaf_checker). Unclear if the issue is on the checkers side or the repositories, so for now noted here.
+
+Branch 15 (7.1.15_Requirement_15_ROLIE_Feed) has an unexplained error in Requirement 19. However, since Requirement 15 does alter the signatures (and Requirement 19 is about the signatures), the error might be intended.
+
+Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors in other requirements, but those are to be expected without a functional PMD.
+
 # Changes branch
 | Branch Name                                                   | Affected Path | Description of Changes           |
 |:--------------------------------------------------------------|-----|-----------------------------|
