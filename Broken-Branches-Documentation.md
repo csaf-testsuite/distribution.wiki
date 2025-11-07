@@ -81,12 +81,15 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 │   │   └── index.txt
 │   ├── service.json
 │   └── white
+│       ├── 2017
+│       │   ├── white_4.json
 │       ├── 2018
 │       │   ├── white_3.json
 │       ├── 2019
 │       │   ├── white_2.json
 │       ├── 2020
 │       │   ├── white_1.json
+│       │   ├── white_11.json
 │       ├── category-white.json
 │       ├── changes.csv
 │       ├── csaf-feed-tlp-white.json
