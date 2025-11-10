@@ -9,8 +9,6 @@ This page documents the newly created branches that derive from the correct bran
 
 The Informational, Optional and Mandatory tests have not been fully checked for conformity.
 
-Branch 15 (7.1.15_Requirement_15_ROLIE_Feed) has an unexplained error in Requirement 19. However, since Requirement 15 does alter the signatures (and Requirement 19 is about the signatures), the error might be intended.
-
 Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors in other requirements, but those are to be expected without a functional PMD.
 
 [6.1.6_Contradicting_Product_Status](https://github.com/csaf-testsuite/distribution/tree/6.1.6_Contradicting_Product_Status) has additional errors introduced.
