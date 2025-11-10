@@ -9,8 +9,6 @@ This page documents the newly created branches that derive from the correct bran
 
 The Informational, Optional and Mandatory tests have not been fully checked for conformity.
 
-Branch 2 (7.1.2_Requirement_2_Filename ) has a number of issues when tested against the used-for-testing [CSAF Checker](https://github.com/gocsaf/csaf?tab=readme-ov-file#csaf_checker). Unclear if the issue is on the checkers side or the repositories, so for now noted here.
-
 Branch 15 (7.1.15_Requirement_15_ROLIE_Feed) has an unexplained error in Requirement 19. However, since Requirement 15 does alter the signatures (and Requirement 19 is about the signatures), the error might be intended.
 
 Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors in other requirements, but those are to be expected without a functional PMD.
@@ -34,7 +32,7 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 | 7.1.12_Requirement_12_index.txt                               | `csaf/amber/index.txt` |  Remove `csaf/amber/index.txt`                 |
 | 7.1.13_Requirement_13_changes.csv                             | `csaf/white/changes.csv`|  Change sorting order in `csaf/white/changes.csv` |
 | 7.1.14_Requirement_14_Directory_listings                      | |  Is a server configuration.                             |
-| 7.1.15_Requirement_15_ROLIE_Feed                              | `csaf/red/csaf-feed-tlp-white.json`   |  Remove field `feed.entry.link.rel = signature` for white_2.json                     |
+| 7.1.15_Requirement_15_ROLIE_Feed                              | `csaf/white/csaf-feed-tlp-white.json`   |  Invalidate timestamp for update in csaf-feed-tlp-white.json                     |
 | 7.1.16_Requirement_16_ROLIE_service_document                  | `csaf/service.json`  |  Remove JSON formatting by removing the first`{` and last `}` from file `csaf/service.json`                             |
 | 7.1.17_Requirement_17_ROLIE_category_document                 | `csaf/white/category-white.json` |  Remove JSON formatting from file `csaf/white/category-white.json` by removing the file content                             |
 | ~~7.1.19_Requirement_19_Signatures~~                           | ~~`csaf/white/2020/white_1.json.asc`~~ | Not in scope, but a branch is available. ~~Remove `csaf/white/2020/white_1.json.asc`~~     |
