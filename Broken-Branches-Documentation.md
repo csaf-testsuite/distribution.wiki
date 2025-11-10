@@ -21,7 +21,7 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 | Branch Name                                                   | Affected Path | Description of Changes           |
 |:--------------------------------------------------------------|-----|-----------------------------|
 | 7.1.1_Requirement_1_Valid_CSAF_Document                       | `csaf/white/2020/white_1.json` | Change `tracking.status` to `incorrect status` in file `csaf/white/2020/white_1.json` and generate the signature and integrity files.                             |
-| 7.1.2_Requirement_2_Filename                                  | `csaf/amber/2020/amber_1.json` | Rename `csaf/amber/2020/amber_1.json` to <br> `csaf/amber/2020/amber#1.json`.  |
+| 7.1.2_Requirement_2_Filename                                  | `csaf/white/2018/white_3.json` | Change document.tracking.id to white_1 in <br> `csaf/white/2018/white_3.json`.  |
 | 7.1.3_Requirement_3_TLS                                       | | Is a server configuration.                              |
 | 7.1.4_Requirement_4_TLP_WHITE                                 | `csaf/amber/2019/amber_2.json` |  `csaf/amber/2019/amber_2.json` is now TLP:WHITE and still access-protected. All signatures and hashes for this file updated as well. Csaf-feeds for amber and white also updated|
 | 7.1.5_Requirement_5_TLP_AMBER_and_TLP_RED                     |`csaf/white/2019/white_2.json`  | `csaf/white/2019/white_2.json` is now TLP:RED and still not access-protected. All signatures and hashes for this file updated as well. Csaf-feeds for red and white also updated                              |
