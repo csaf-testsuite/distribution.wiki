@@ -7,6 +7,8 @@ This page documents the newly created branches that derive from the correct bran
 
 # Current Issues
 
+The Informational, Optional and Mandatory tests have not been fully checked for conformity.
+
 Branch 2 (7.1.2_Requirement_2_Filename ) has a number of issues when tested against the used-for-testing [CSAF Checker](https://github.com/gocsaf/csaf?tab=readme-ov-file#csaf_checker). Unclear if the issue is on the checkers side or the repositories, so for now noted here.
 
 Branch 15 (7.1.15_Requirement_15_ROLIE_Feed) has an unexplained error in Requirement 19. However, since Requirement 15 does alter the signatures (and Requirement 19 is about the signatures), the error might be intended.
@@ -96,3 +98,29 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 │       └── index.txt
 └── security.txt
 ```
+
+------------------------------
+
+# CSAF 2.1 Branches
+
+[2.1_main](https://github.com/csaf-testsuite/distribution/tree/2.1_main)
+
+Derived from the main branch for the 2.0 specification by making the following changes:
+
+All documents that were previously TLP:WHITE are now TLP:CLEAR
+
+Quotes at the start and end of each entry within Changes.csv were removed
+
+The other changed requirements are either Server-side or already fulfilled regardless.
+
+2.1_7.1.1_Requirement_1_Valid_CSAF_Document:
+Change `tracking.status` to `incorrect status` in file `csaf/clear/2020/white_1.json`
+
+-------------------------------
+
+# Other Branches
+
+https://github.com/csaf-testsuite/contravider/issues/12 lead to branch [issue_12](https://github.com/csaf-testsuite/distribution/tree/issue_12):
+
+data/.well-known/csaf/white/csaf-feed-tlp-white.json: Replace 
+``` "updated": "2025-05-02T06:30:34Z",``` with ```"updated": "",``` for feed.updated
