@@ -28,7 +28,7 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 | 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Remove `security.txt`  |
 | 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | `csaf/provider-metadata.json` |  Change https to http in `canonical_url` in `csaf/provider-metadata.json`  |
 | 7.1.10_Requirement_10_DNS_Path                                | |  Is a server configuration.                             |
-| 7.1.11_Requirement_11_One_folder_per_year                     | `csaf/green/2020` |  Rename folder `csaf/green/2020` to `csaf/green/2020_incorrect`    |
+| 7.1.11_Requirement_11_One_folder_per_year                     | `csaf/white/2020/white_11.json` |  Change document.tracking.release date to be within 2021, making this advisory misplaced    |
 | 7.1.12_Requirement_12_index.txt                               | `csaf/amber/index.txt` |  Remove `csaf/amber/index.txt`                 |
 | 7.1.13_Requirement_13_changes.csv                             | `csaf/white/changes.csv`|  Change sorting order in `csaf/white/changes.csv` |
 | 7.1.14_Requirement_14_Directory_listings                      | |  Is a server configuration.                             |
