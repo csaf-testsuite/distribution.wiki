@@ -11,8 +11,6 @@ The Informational, Optional and Mandatory tests have not been fully checked for 
 
 Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors in other requirements, but those are to be expected without a functional PMD.
 
-[6.1.6_Contradicting_Product_Status](https://github.com/csaf-testsuite/distribution/tree/6.1.6_Contradicting_Product_Status) has additional errors introduced.
-
 # Changes branch
 | Branch Name                                                   | Affected Path | Description of Changes           |
 |:--------------------------------------------------------------|-----|-----------------------------|
@@ -34,7 +32,7 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 | 7.1.16_Requirement_16_ROLIE_service_document                  | `csaf/service.json`  |  Remove JSON formatting by removing the first`{` and last `}` from file `csaf/service.json`                             |
 | 7.1.17_Requirement_17_ROLIE_category_document                 | `csaf/white/category-white.json` |  Remove JSON formatting from file `csaf/white/category-white.json` by removing the file content                             |
 | ~~7.1.19_Requirement_19_Signatures~~                           | ~~`csaf/white/2020/white_1.json.asc`~~ | Not in scope, but a branch is available. ~~Remove `csaf/white/2020/white_1.json.asc`~~     |
-|6.1.6_Contradicting_Product_Status|csaf/white/2017/white_4.json| Have p1 be both known affected and known not affected. NOTE: Currently also leads to errors like missing remiadiation. Needs fix|
+|6.1.6_Contradicting_Product_Status|csaf/white/2017/white_4.json| Have p1 be both known affected and known not affected.|
 |6.1.12_Language|csaf/white/2020/white_11.json|Invalid language "ez"|
 
 # Folder structure
