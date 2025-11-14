@@ -20,7 +20,7 @@ Branch 7 (7.1.7_Requirement_7_provider-metadata.json) causes a number of errors 
 | 7.1.4_Requirement_4_TLP_WHITE                                 | `csaf/amber/2019/amber_2.json` |  `csaf/amber/2019/amber_2.json` is now TLP:WHITE and still access-protected. All signatures and hashes for this file updated as well. Csaf-feeds for amber and white also updated|
 | 7.1.5_Requirement_5_TLP_AMBER_and_TLP_RED                     |`csaf/white/2019/white_2.json`  | `csaf/white/2019/white_2.json` is now TLP:RED and still not access-protected. All signatures and hashes for this file updated as well. Csaf-feeds for red and white also updated                              |
 | 7.1.6_Requirement_6_No_Redirects                              | |  Is a server configuration.                             |
-| 7.1.7_Requirement_7_provider-metadata.json                    | `csaf/provider-metadata.json` |  Set last updated to invalid timestamp  "9999-99-99T99:99:99Z"   |
+| 7.1.7_Requirement_7_provider-metadata.json                    | `csaf/provider-metadata.json` |  Remove file content except for the beginning {.   |
 | 7.1.8_Requirement_8_security.txt                              | `security.txt` |  Remove `security.txt`  |
 | 7.1.9_Requirement_9_Well-known_URL_for_provider-metadata.json | `csaf/provider-metadata.json` |  Change https to http in `canonical_url` in `csaf/provider-metadata.json`  |
 | 7.1.10_Requirement_10_DNS_Path                                | |  Is a server configuration.                             |
